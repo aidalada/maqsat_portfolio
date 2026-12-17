@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+      xmlns:w="urn:schemas-microsoft-com:office:word"
+      xmlns="http://www.w3.org/TR/REC-html40" lang="kk">
+<head>
+  <meta charset="utf-8" />
+  <title>Спорт залы мен ашық алаңдағы қауіпсіздік нұсқаулығы (9–11 сынып)</title>
+  <style>
+    body { font-family: "Times New Roman", Arial, sans-serif; font-size: 11pt; color: #121417; line-height: 1.4; }
+    h1 { font-size: 14pt; text-align: center; text-transform: uppercase; margin-bottom: 6pt; }
+    h2 { font-size: 12pt; margin-top: 12pt; margin-bottom: 6pt; color: #121417; }
+    p { margin: 4pt 0; }
+    table { width: 100%; border-collapse: collapse; margin-top: 8pt; margin-bottom: 10pt; }
+    th, td { border: 1px solid #222; padding: 5pt 6pt; vertical-align: top; text-align: left; font-size: 10pt; }
+    th { background-color: #f0eee8; font-weight: bold; }
+    .quarter-row td { background-color: #e6e3da; font-weight: bold; }
+    .meta { font-size: 10.5pt; margin-bottom: 8pt; }
+    .sign { margin-top: 14pt; font-size: 10.5pt; }
+  </style>
+</head>
+<body>
+<h1>Спорт залы мен ашық алаңдағы қауіпсіздік нұсқаулығы (9–11 сынып)</h1>
+     <p class="meta"><b>Мектеп:</b> №4 жалпы орта білім беретін мектеп &nbsp;|&nbsp; <b>Машықкер:</b> Тилеубай Мақсат</p>
+     <p><b>Талаптар:</b> Сырғанамайтын спорт аяқ киімі, 8–10 мин қыздырыну, 1.5 м қауіпсіз арақашықтық, мұғалім нұсқауын бұлжытпай орындау.</p>
+</body>
+</html>

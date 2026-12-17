@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+      xmlns:w="urn:schemas-microsoft-com:office:word"
+      xmlns="http://www.w3.org/TR/REC-html40" lang="kk">
+<head>
+  <meta charset="utf-8" />
+  <title>6-сынып КТЖ</title>
+  <style>
+    body { font-family: "Times New Roman", Arial, sans-serif; font-size: 11pt; color: #121417; line-height: 1.4; }
+    h1 { font-size: 14pt; text-align: center; text-transform: uppercase; margin-bottom: 6pt; }
+    h2 { font-size: 12pt; margin-top: 12pt; margin-bottom: 6pt; color: #121417; }
+    p { margin: 4pt 0; }
+    table { width: 100%; border-collapse: collapse; margin-top: 8pt; margin-bottom: 10pt; }
+    th, td { border: 1px solid #222; padding: 5pt 6pt; vertical-align: top; text-align: left; font-size: 10pt; }
+    th { background-color: #f0eee8; font-weight: bold; }
+    .quarter-row td { background-color: #e6e3da; font-weight: bold; }
+    .meta { font-size: 10.5pt; margin-bottom: 8pt; }
+    .sign { margin-top: 14pt; font-size: 10.5pt; }
+  </style>
+</head>
+<body>
+<h1>6-сынып — КҮНТІЗБЕЛІК-ТАҚЫРЫПТЫҚ ЖОСПАР</h1>
+     <p class="meta"><b>Пәні:</b> Дене шынықтыру &nbsp;|&nbsp; <b>Оқу жылы:</b> 2026–2027 &nbsp;|&nbsp; <b>Аптасына:</b> 3 сағат &nbsp;|&nbsp; <b>Жылына:</b> 102 сағат</p>
+     <p class="meta"><b>Мектеп:</b> №4 жалпы орта білім беретін мектеп &nbsp;|&nbsp; <b>Машықкер:</b> Тилеубай Мақсат</p>
+     <table>
+       <thead><tr><th>№</th><th>Тоқсан / бөлім</th><th>Сабақ тақырыптарының мазмұны</th><th>Сағат саны</th><th>Мерзімі</th><th>Ескерту</th></tr></thead>
+       <tbody>
+      <tr class="quarter-row"><td colspan="6">I тоқсан — 23 сағат</td></tr>
+      <tr><td>1</td><td><b>1-бөлім. Жүгіру, секіру, лақтыру дағдылары</b></td><td>Қауіпсіздік; физикалық жүктеме кезіндегі ағза өзгерістері; жүгіру мен секіру; снаряд лақтыру; эстафеталар.</td><td>12</td><td></td><td></td></tr><tr><td>2</td><td><b>2-бөлім. Командалық спорттық ойындар</b></td><td>Ойын техникасы; тактикалық әрекеттер; командада жұмыс және көшбасшылық.</td><td>11</td><td></td><td></td></tr>
+      <tr class="quarter-row"><td colspan="6">II тоқсан — 24 сағат</td></tr>
+      <tr><td>3</td><td><b>3-бөлім. Құрал-жабдықтар арқылы гимнастика дағдылары</b></td><td>Саптық жаттығулар; акробатикалық комбинациялар; снарядтардағы жаттығулар; топтық кешен.</td><td>15</td><td></td><td></td></tr><tr><td>4</td><td><b>4-бөлім. Қазақтың ұлттық және зияткерлік ойындары</b></td><td>Ұлттық ойындар; жарыс ережелері; тактика, стратегия және төрелік ету.</td><td>9</td><td></td><td></td></tr>
+      <tr class="quarter-row"><td colspan="6">III тоқсан — 30 сағат</td></tr>
+      <tr><td>5</td><td><b>5-бөлім. Шаңғы/кросс/коньки дайындығы</b></td><td>Қауіпсіздік; арнайы қозғалыс дағдылары; күш пен шыдамдылық; қашықтықты өту.</td><td>12</td><td></td><td></td></tr><tr><td>6</td><td><b>6-бөлім. Шытырман оқиғалы ойындар</b></td><td>Ынтымақтастық; рөлдерді бөлу; мәселені шешу; сыни ойлау; әділ ойын.</td><td>18</td><td></td><td></td></tr>
+      <tr class="quarter-row"><td colspan="6">IV тоқсан — 25 сағат</td></tr>
+      <tr><td>7</td><td><b>7-бөлім. Ойын арқылы дағдыларды жақсарту</b></td><td>Допқа ие болу; алаңда бағдарлау; тактикалық әрекеттер; ойындарды талдау және көрсету.</td><td>12</td><td></td><td></td></tr><tr><td>8</td><td><b>8-бөлім. Жүгіру, секіру, лақтыру дағдыларын жетілдіру</b></td><td>Ағзаның бейімделуі; денені қыздыру; қозғалыс белсенділігі арқылы денсаулықты нығайту.</td><td>13</td><td></td><td></td></tr></tbody>
+       <tfoot><tr class="quarter-row"><td colspan="3">Жалпы сағат саны</td><td>102</td><td colspan="2"></td></tr></tfoot>
+     </table>
+     <p><b>Нормативтік негіз:</b> ҚР Оқу-ағарту министрінің 2022 жылғы 16 қыркүйектегі №399 бұйрығы.</p>
+     <p class="sign"><b>Машықкер:</b> Тилеубай Мақсат __________________ &nbsp;&nbsp; <b>ӘБ жетекшісі:</b> __________________</p>
+</body>
+</html>

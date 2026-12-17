@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+      xmlns:w="urn:schemas-microsoft-com:office:word"
+      xmlns="http://www.w3.org/TR/REC-html40" lang="kk">
+<head>
+  <meta charset="utf-8" />
+  <title>ҚМЖ: Баскетбол (7-сынып)</title>
+  <style>
+    body { font-family: "Times New Roman", Arial, sans-serif; font-size: 11pt; color: #121417; line-height: 1.4; }
+    h1 { font-size: 14pt; text-align: center; text-transform: uppercase; margin-bottom: 6pt; }
+    h2 { font-size: 12pt; margin-top: 12pt; margin-bottom: 6pt; color: #121417; }
+    p { margin: 4pt 0; }
+    table { width: 100%; border-collapse: collapse; margin-top: 8pt; margin-bottom: 10pt; }
+    th, td { border: 1px solid #222; padding: 5pt 6pt; vertical-align: top; text-align: left; font-size: 10pt; }
+    th { background-color: #f0eee8; font-weight: bold; }
+    .quarter-row td { background-color: #e6e3da; font-weight: bold; }
+    .meta { font-size: 10.5pt; margin-bottom: 8pt; }
+    .sign { margin-top: 14pt; font-size: 10.5pt; }
+  </style>
+</head>
+<body>
+<h1>ҚЫСҚА МЕРЗІМДІ САБАҚ ЖОСПАРЫ (ҚМЖ)</h1>
+     <table>
+       <tr><th>Мектеп:</th><td>№4 жалпы орта білім беретін мектеп</td><th>Машықкер:</th><td>Тилеубай Мақсат</td></tr>
+       <tr><th>Пәні:</th><td>Дене шынықтыру</td><th>Сынып:</th><td>7-сынып</td></tr>
+       <tr><th>Тақырыбы:</th><td colspan="3"><b>Баскетбол ойынында допты алып жүру және екі қолмен кеудеден беру техникасы</b></td></tr>
+       <tr><th>Оқу мақсаттары:</th><td colspan="3">7.1.4.1 — қозғалыс дағдыларын жетілдіру үшін дене жаттығуларын орындау техникасын көрсету; 7.2.4.1 — спорттық ойындардағы ережелер мен тактикалық өзара іс-әрекетті сақтау.</td></tr>
+     </table>
+     <h2>Сабақ барысы</h2>
+     <table>
+       <thead><tr><th style="width:160pt">Сабақ кезеңдері</th><th>Жоспарланған іс-әрекеттер</th></tr></thead>
+       <tbody><tr><td><b>Сабақтың басы (10 мин)</b></td><td>Сапқа тұру, рапорт, қауіпсіздік ережелері, жалпы дамыту жаттығулары және саусақ-білезік буындарын қыздыру.</td></tr><tr><td><b>Сабақтың ортасы (28 мин)</b></td><td>Конустар арасынан оң/сол қолмен доп алып жүру; жұптық кеудеден пас; «Үшбұрышты пас» комбинациясы; оқу ойыны (3×3 / 5×5).</td></tr><tr><td><b>Сабақтың соңы (7 мин)</b></td><td>Тыныс алуды қалпына келтіру, дескриптор бойынша бағалау, «Табыс сатысы» рефлексиясы.</td></tr></tbody>
+     </table>
+     <p class="sign"><b>Құрастырған:</b> Ж. Мусин атындағы колледждің 4-курс студенті Тилеубай Мақсат</p>
+</body>
+</html>
